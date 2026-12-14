@@ -175,12 +175,12 @@ export const planDetails: PlanDetail[] = [
         ],
       },
     ],
-    // ⚠️ Nota para el equipo (no mostrar al público): el sitio oficial tiene una inconsistencia
+    // Nota para el equipo (no mostrar al público): el sitio oficial tiene una inconsistencia
     // entre esta tabla comparativa y la pestaña propia de MH80 dentro de la misma página oficial:
     // la pestaña indica deducible $100 y 90% en hospitalización/exámenes, mientras que la tabla
-    // comparativa y la página propia de MH80 (metrohumana80/) indican $200 y 80%. Aquí se usan
-    // los valores de la página propia de MH80 ($200 / 80%) tal como pidió el equipo comercial.
-    // Pendiente de validar y unificar con Comercial antes de corregir el sitio oficial.
+    // comparativa y la página propia de MH80 (metrohumana80/) indican $200 y 80%. Comercial
+    // confirmó que el valor correcto es $200 / 80% (los que ya usa este sitio); el sitio
+    // oficial sigue con la inconsistencia, pero no es parte de este rediseño.
     faqTitle: "Preguntas Frecuentes del Plan Individual y Familiar",
     faqs: [
       {
