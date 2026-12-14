@@ -149,8 +149,16 @@ export const planDetails: PlanDetail[] = [
           { label: "Hospitales referenciales", values: ["Northospital (Quito) / Hospital Clínica San Francisco (Guayaquil)", "Northospital (Quito) / Hospital Clínica San Francisco (Guayaquil)", "Hospital Metropolitano (Quito) / Omni Hospital (Guayaquil)", "Hospital Metropolitano (Quito) / Omni Hospital (Guayaquil)", "Hospital Metropolitano (Quito) / Omni Hospital (Guayaquil)"] },
           { label: "Hospitalización cobertura de hasta el", values: ["90%", "90%", "90%", "80%", "90%"] },
           { label: "Exámenes de diagnóstico cobertura de hasta el", values: ["90%", "90%", "90%", "80%", "90%"] },
-          { label: "Consultas médicas desde", values: ["$4,00", "$4,00", "$4,00", "$4,00", "$4,00"] },
-          { label: "Medicinas cobertura de hasta el", values: ["90%", "90%", "90%", "90%", "90%"] },
+          // Antes esta fila mostraba "$4,00" repetido para los 5 planes (placeholder
+          // que nunca se actualizó). Valor real por plan, tomado de la página propia
+          // de cada plan (misma fuente [C] citada ahí): PH15/PH30 $8 (Red CAM,
+          // especialidades básicas), MH50/MH150 $4, MH80 desde $0 (rango $0–$25).
+          { label: "Consultas médicas desde", values: ["$8,00", "$8,00", "$4,00", "$0,00", "$4,00"] },
+          // Antes esta fila mostraba "90%" repetido para los 5 planes. Cada página
+          // propia describe un rango de dos niveles (70%-90%) según vademécum, salvo
+          // MH80, donde el contrato solo confirma el 70% (el 90% de vademécum A está
+          // marcado como pendiente de validar con Comercial en metrohumana80/mh80Data.ts).
+          { label: "Medicinas cobertura de hasta el", values: ["70%-90%", "70%-90%", "70%-90%", "70%", "70%-90%"] },
         ],
       },
       {

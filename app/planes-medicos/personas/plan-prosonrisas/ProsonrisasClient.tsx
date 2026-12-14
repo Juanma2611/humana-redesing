@@ -101,7 +101,7 @@ const summaryTable = [
   { label: "Odontopediatría", plus: "Parcial", full: "100%" },
   { label: "Periodoncia", plus: "x", full: "check" },
   { label: "Blanqueamiento", plus: "x", full: "check" },
-  { label: "Precios", plus: "$6.63", full: "$23.08" },
+  { label: "Precios", plus: "$6,63", full: "$23,08" },
 ];
 
 /* Tabla "Coberturas al detalle" oficial */
@@ -149,8 +149,8 @@ const officialFaqs = [
   {
     question: "¿Cuál es la diferencia entre el Plan Plus y el Plan Full?",
     answer: [
-      "Plan Plus ($6.63 por persona): cubre 36 procedimientos básicos y preventivos, consultas y limpiezas.",
-      "Plan Full ($23.08 por persona): ofrece una cobertura más amplia, incluyendo 50 procedimientos especializados como endodoncia, periodoncia y blanqueamiento.",
+      "Plan Plus ($6,63 por persona): cubre 36 procedimientos básicos y preventivos, consultas y limpiezas.",
+      "Plan Full ($23,08 por persona): ofrece una cobertura más amplia, incluyendo 50 procedimientos especializados como endodoncia, periodoncia y blanqueamiento.",
     ],
   },
   {
@@ -174,7 +174,7 @@ const officialFaqs = [
   {
     question: "¿Cuánto cuesta el Plan Dental Prosonrisas y qué formas de pago aceptan?",
     answer: [
-      "Plan Plus: desde $6.63 por persona. Plan Full: desde $23.08 por persona. Aceptamos pagos mediante tarjeta de crédito, débito, transferencia bancaria o débito automático.",
+      "Plan Plus: desde $6,63 por persona. Plan Full: desde $23,08 por persona. Aceptamos pagos mediante tarjeta de crédito, débito, transferencia bancaria o débito automático.",
     ],
   },
   {
