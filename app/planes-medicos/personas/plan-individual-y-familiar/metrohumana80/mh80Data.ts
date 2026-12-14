@@ -244,9 +244,10 @@ export const chapters: Chapter[] = [
       { label: "Medicamentos homeopáticos prescritos por médico acreditado", value: "30% de copago, sublímite $1.000" }, // [C] pág. 2
       { label: "Carencia", value: "30 días" }, // [C] pág. 2
     ],
-    conditions: [
-      { label: "Referencia comercial de tope anual y desglose por vademécum", value: "Tope anual $1.000 · Genéricos 90% / Marca 70% (según tabla comercial [A], pendiente de validar contra el contrato)" }, // [A]
-    ],
+    // El desglose por vademécum (90%/70%, tope $1.000) de la tabla comercial [A]
+    // no está confirmado contra el contrato [C] (ver nota arriba), así que no se
+    // muestra como dato público; este capítulo no usa el acordeón de condiciones.
+    conditions: [],
   },
   {
     id: "maternidad",
