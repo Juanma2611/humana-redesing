@@ -42,7 +42,7 @@ const dentalQuestions: Question[] = [
 const dentalAddOnQuestion: Question = { key: "dentalAddOn", title: "Cuidar tu sonrisa también es parte de tu bienestar.", help: "¿Quieres añadir protección dental a tu recomendación?", options: [["yes", "Sí, quiero proteger mi sonrisa"], ["no", "No, continuar solo con mi plan médico"]] };
 
 const resultMap = {
-  ph15: { name: "PH15", segment: "individual", icon: Sparkles, reason: "Una opción para empezar a cuidarte, con consultas accesibles y respaldo hospitalario.", points: ["$15.000 anuales", "Consultas desde $4", "90% hospitalario en red"] },
+  ph15: { name: "PH15", segment: "individual", icon: Sparkles, reason: "Una opción para empezar a cuidarte, con consultas accesibles y respaldo hospitalario.", points: ["$15.000 anuales", "Consultas desde $8", "90% hospitalario en red"] },
   ph30: { name: "PH30", segment: "individual", icon: HeartPulse, reason: "Respaldo cotidiano para consultas, exámenes y atención hospitalaria.", points: ["$30.000 anuales", "Médico a domicilio", "Maternidad y niño sano"] },
   mh50: { name: "MH50", segment: "familiar", icon: UsersRound, reason: "La opción destacada para proteger a tu familia con cobertura equilibrada.", points: ["$50.000 por incapacidad", "90% hospitalario en red", "Psicología y nutrición"] },
   mh80: { name: "Metrohumana80", segment: "familiar", icon: ScanHeart, reason: "Pensado para quienes valoran atención especializada y tecnología médica.", points: ["$80.000 por incapacidad", "Cirugía robótica", "Bienestar integral"] },

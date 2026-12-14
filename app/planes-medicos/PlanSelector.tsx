@@ -211,7 +211,7 @@ const plans: Plan[] = [
     limit: "$10.000", limitNote: "cobertura por colaborador", deductible: "$50 · $80 · $100", network: "Metrohumana", icon: Building2, business: true,
     benefits: [{ icon: UsersRound, label: "Protección para empleados" }, { icon: Layers3, label: "Familiares opcionales" }, { icon: WalletCards, label: "Cobertura configurable" }, { icon: Phone, label: "Teleconsulta" }],
     details: [
-      { title: "Configura el plan", icon: WalletCards, items: ["Coberturas de $10.000, $20.000 o $50.000", "Deducibles de $100, $150 o $180", "Porcentajes configurables", "Maternidad opcional"] },
+      { title: "Configura el plan", icon: WalletCards, items: ["Cobertura por enfermedad de $10.000", "Deducibles de $50, $80 o $100", "Porcentajes configurables", "Maternidad opcional"] },
       { title: "Cuida a tu equipo", icon: UsersRound, items: ["Red ambulatoria con copagos", "Extensión a familiares", "Farmacias en convenio", "Opciones según contratación"] },
       { title: "Atención cercana", icon: Stethoscope, items: ["Teleconsulta", "Médico a domicilio", "Ambulancia terrestre", "Red médica según configuración"] },
       { title: "Valor para la empresa", icon: Building2, items: ["Bienestar para colaboradores", "Beneficio laboral competitivo", "Opciones escalables", "Acompañamiento empresarial"] },
